@@ -170,3 +170,14 @@ Projeto desenvolvido em Java como atividade acadêmica, com foco em programaçã
 
 Em desenvolvimento. As funcionalidades descritas como previstas serão incorporadas e testadas ao longo da implementação.
 
+## 👥 Integrantes do Grupo
+
+| Nome | RA |
+|------|---:|
+| Mateus Vitalino Jesus de Almeida | 12725148609 |
+| Silas Silva Rocha | 12724163789 |
+| Rodrigo Silva Santana | 12725143243 |
+| Jeferson dos Santos Vieira | 12725161355 |
+| José Leonardo de Almeida Santos | 12725217611 |
+
+---
